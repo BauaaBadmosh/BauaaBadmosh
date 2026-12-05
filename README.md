@@ -1,37 +1,74 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Bauaa</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+</p>
 
 
 
-## 🛠️ Languages & Tools
+<h2 align="center">Tech Stack</h2>
 
-### Frontend Development
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
+<p align="center">
+  <i>Technologies I use to build, learn and grow as a developer.</i>
+</p>
 
-### Backend Development
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,php,py,java,django,flask,fastapi&theme=dark)](https://skillicons.dev)
+<br>
 
-### Systems Programming
-[![Systems](https://skillicons.dev/icons?i=c,cpp,cs,rust,go&theme=dark)](https://skillicons.dev)
+<table align="center">
+  <tr>
+    <td align="center"><b>Programming Languages</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=c,cpp,java,py&theme=dark" />
+      </a>
+    </td>
+  </tr>
 
-### Database & Storage
-[![Database](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,supabase,firebase&theme=dark)](https://skillicons.dev)
+  <tr>
+    <td align="center"><b>Frontend Development</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+      </a>
+    </td>
+  </tr>
 
-### Cybersecurity & Operating Systems
-[![Security](https://skillicons.dev/icons?i=kali,linux,ubuntu,arch,bash,powershell&theme=dark)](https://skillicons.dev)
+  <tr>
+    <td align="center"><b>Backend Development</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=php,nodejs,express&theme=dark" />
+      </a>
+    </td>
+  </tr>
 
-### Cloud & DevOps
-[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,vercel,netlify&theme=dark)](https://skillicons.dev)
+  <tr>
+    <td align="center"><b>Database Management</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+      </a>
+    </td>
+  </tr>
 
-### Version Control & Development Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio,postman&theme=dark)](https://skillicons.dev)
+  <tr>
+    <td align="center"><b>Cybersecurity & OS</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark" />
+      </a>
+    </td>
+  </tr>
 
-### AI & Machine Learning
-[![AI](https://skillicons.dev/icons?i=py,tensorflow,pytorch,opencv,sklearn&theme=dark)](https://skillicons.dev)
-
-### UI/UX & Design
-[![Design](https://skillicons.dev/icons?i=figma,ps,ai,xd&theme=dark)](https://skillicons.dev)
+  <tr>
+    <td align="center"><b>Development Tools</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 <div align="center">
