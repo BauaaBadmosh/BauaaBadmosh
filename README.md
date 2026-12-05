@@ -1,7 +1,5 @@
-<h1 align="center">Bauaa</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=17&amp;duration=2500&amp;pause=1000&amp;color=999999&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=600&amp;lines=%3E_+INITIALIZING...;%3E_+LOADING+MODULES...;%3E_+SYSTEM+READY." alt="Animated terminal status" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=32&amp;duration=2400&amp;pause=1600&amp;color=F0F6FC&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=500&amp;height=65&amp;lines=I%27m+Bauaa" alt="I'm Bauaa" />
 </p>
 
 <p align="center">
