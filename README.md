@@ -1,11 +1,11 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=32&amp;duration=2400&amp;pause=1600&amp;color=F0F6FC&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=500&amp;height=65&amp;lines=I%27m+Bauaa" alt="I'm Bauaa" />
 </p>
-
+<hr>
 
 <!-- ================= SPACE SHOOTER ================= -->
 
-<h2 align="center">Space Shooter</h2>
+
 
 <p align="center">
   <img
