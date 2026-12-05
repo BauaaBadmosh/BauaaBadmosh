@@ -1,78 +1,128 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Bauaa</h1>
+
+<!-- ==================== HEADER ==================== -->
+
+<h1 align="center">
+  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" width="35" alt="" /> I'm Bauaa
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=B0B0B0&center=true&vCenter=true&width=500&lines=BUILD.+BREAK.+LEARN.+REPEAT.;CODE+%2F%2F+CREATE+%2F%2F+EVOLVE" alt="Typing animation" />
+</p>
+
+<!-- ==================== BANNER ==================== -->
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </p>
 
+<br>
 
+<!-- ==================== TECH STACK ==================== -->
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center">
+  ＴＥＣＨ　ＳＴＡＣＫ
+</h2>
 
 <p align="center">
-  <i>Technologies I use to build, learn and grow as a developer.</i>
+  <samp>LANGUAGES // FRAMEWORKS // TOOLS</samp>
 </p>
 
 <br>
 
-<table align="center">
+<div align="center">
+
+<table>
   <tr>
-    <td align="center"><b>Programming Languages</b></td>
-    <td>
+    <td width="50%" align="center">
+      <br>
+      <samp>01 ─ PROGRAMMING LANGUAGES</samp>
+      <br><br>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=c,cpp,java,py&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=c,cpp,java,py&theme=dark" alt="Programming Languages" />
       </a>
+      <br><br>
+      <sub>C · C++ · Java · Python</sub>
+      <br><br>
+    </td>
+    <td width="50%" align="center">
+      <br>
+      <samp>02 ─ FRONTEND DEVELOPMENT</samp>
+      <br><br>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="Frontend Development" />
+      </a>
+      <br><br>
+      <sub>HTML · CSS · JavaScript · React · Bootstrap</sub>
+      <br><br>
     </td>
   </tr>
-
   <tr>
-    <td align="center"><b>Frontend Development</b></td>
-    <td>
+    <td width="50%" align="center">
+      <br>
+      <samp>03 ─ BACKEND DEVELOPMENT</samp>
+      <br><br>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=php,nodejs,express&theme=dark" alt="Backend Development" />
       </a>
+      <br><br>
+      <sub>PHP · Node.js · Express.js</sub>
+      <br><br>
+    </td>
+    <td width="50%" align="center">
+      <br>
+      <samp>04 ─ DATABASE MANAGEMENT</samp>
+      <br><br>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Database Management" />
+      </a>
+      <br><br>
+      <sub>MySQL · MongoDB</sub>
+      <br><br>
     </td>
   </tr>
-
   <tr>
-    <td align="center"><b>Backend Development</b></td>
-    <td>
+    <td width="50%" align="center">
+      <br>
+      <samp>05 ─ CYBERSECURITY &amp; OS</samp>
+      <br><br>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=php,nodejs,express&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark" alt="Cybersecurity and Operating Systems" />
       </a>
+      <br><br>
+      <sub>Kali Linux · Linux · Bash</sub>
+      <br><br>
     </td>
-  </tr>
-
-  <tr>
-    <td align="center"><b>Database Management</b></td>
-    <td>
+    <td width="50%" align="center">
+      <br>
+      <samp>06 ─ DEVELOPMENT TOOLS</samp>
+      <br><br>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools" />
       </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center"><b>Cybersecurity & OS</b></td>
-    <td>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark" />
-      </a>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center"><b>Development Tools</b></td>
-    <td>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-      </a>
+      <br><br>
+      <sub>Git · GitHub · VS Code</sub>
+      <br><br>
     </td>
   </tr>
 </table>
 
-
-<div align="center">
-  <!---->
 </div>
 
-<p align="center"><sub>Bauaa · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bauaabadmosh">GitSkins</a></sub></p>
+<br>
+
+<!-- ==================== FOOTER ==================== -->
+
+<p align="center">
+  <samp>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</samp>
+</p>
+
+<p align="center">
+  <samp> &lt; / &gt; </samp>
+</p>
+
+<p align="center">
+  <sub>Original template inspiration:
+    <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a>
+    · <a href="https://www.gitskins.com/">GitSkins</a>
+  </sub>
+</p>
