@@ -49,8 +49,4 @@
   <img src="./assets/language-analytics.svg" alt="Repository language distribution, including public forks" width="100%" />
 </p>
 
-<p align="center"><sub>Public repositories · Original + forked · Calculated by code bytes</sub></p>
 
----
-
-<p align="center"><sub>Template inspiration: <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">GitSkins</a></sub></p>
