@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="153" viewBox="0 0 720 153" role="img" aria-labelledby="title desc">
+<title id="title">Language Analytics</title>
+<desc id="desc">Code byte distribution across owned public original and forked repositories.</desc>
+<rect x="1" y="1" width="718" height="151" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="28" y="34" font-size="18" font-weight="600" fill="#f0f6fc">Repository languages</text>
+<text x="28" y="56" font-size="12" fill="#9da7b3">Awaiting first successful workflow run</text>
+<path d="M28 71H692" stroke="#30363d"/>
+<text x="28" y="108" font-size="14" fill="#9da7b3">Run the Language Analytics workflow to load live data.</text>
+</g>
+</svg>
